@@ -1111,8 +1111,8 @@ Review the generated EDA visualizations, classification report, confusion matrix
 
 Aspiring Data Analyst | Python | SQL | Power BI | Excel | Machine Learning
 
-- **GitHub:** [Add your GitHub profile](https://github.com/kshitijshankar)
-- **LinkedIn:** [Add your LinkedIn profile]https://www.linkedin.com/in/kshitij-shankar-98a224203/)
+- **GitHub:** (https://github.com/kshitijshankar)
+- **LinkedIn:** (https://www.linkedin.com/in/kshitij-shankar-98a224203/)
 
 ---
 
